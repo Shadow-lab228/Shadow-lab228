@@ -6,9 +6,9 @@
 
 **Software Developer · Technology Entrepreneur · Product Builder**
 
-Building practical software at the intersection of artificial intelligence, business operations and developer technology.
+I develop software that brings artificial intelligence, practical engineering and thoughtful product design together.
 
-[**Barony**](https://baronyco.com) &nbsp; · &nbsp; [**Selected work**](#selected-engineering-work) &nbsp; · &nbsp; [**Product portfolio**](#product-portfolio) &nbsp; · &nbsp; [**Engineering approach**](#engineering-approach)
+[**Barony**](https://baronyco.com) &nbsp; · &nbsp; [**Engineering work**](#engineering-work) &nbsp; · &nbsp; [**Products**](#product-portfolio) &nbsp; · &nbsp; [**Technical capabilities**](#technical-capabilities) &nbsp; · &nbsp; [**Writing**](#engineering-insights)
 
 </div>
 
@@ -16,32 +16,60 @@ Building practical software at the intersection of artificial intelligence, busi
 
 ## Professional profile
 
-I develop software products that address practical problems for businesses, developers and everyday users. My work through Barony spans full-stack applications, AI-assisted workflows, cross-platform development and privacy-conscious software.
+I am an independent software developer working across applied AI, business operations, developer tooling and cross-platform applications. Through Barony, my focus is building software around real workflows: helping people manage work, understand information and use technology with greater control over their data.
 
-I am particularly interested in bringing intelligence closer to the user: processing information locally where practical, reducing unnecessary operational complexity, and building tools that fit the workflows they are designed to support.
+I am particularly interested in the engineering behind local AI, application architecture, automation and interactive systems. I work from the problem toward the product, considering user experience, implementation trade-offs, security boundaries and the practical requirements of maintaining software.
 
-My development process combines product design, system architecture, implementation, testing and iteration. I use AI-assisted development as an engineering tool, with the aim of evaluating its output against explicit requirements rather than treating generation as proof of correctness.
+AI-assisted development is part of my workflow, not a substitute for engineering judgment. I aim to make technical decisions explicit, evaluate implementations against defined requirements and distinguish a working prototype from a validated release.
+
+## Engineering work
+
+### Public source and technical documentation
+
+The following repositories provide a closer look at development work and technical experiments available on this account. Their documentation and source files are linked so visitors can inspect the implementations directly.
+
+| Repository | Technical focus | Explore |
+| :--- | :--- | :--- |
+| **Ironclad Forge** | AI development workspace integrating a React Native interface, a local Node engine, model orchestration and build-verification workflows. | [Repository](https://github.com/Shadow-lab228/IroncladForge) · [Engine configuration](https://github.com/Shadow-lab228/IroncladForge/blob/main/engine/package.json) |
+| **Nitro Highway Racer X** | Collaborative browser-based 3D racing development, including rendering, procedural environments, simulation, performance tuning and multiplayer architecture. | [Repository](https://github.com/Shadow-lab228/NitroHighwayRacerX) · [Architecture](https://github.com/Shadow-lab228/NitroHighwayRacerX/blob/main/ARCHITECTURE.md) |
+| **Michelangelo Component Splitter** | Project-aware React Native refactoring tool; its documentation describes AST-based extraction, TypeScript-aware prop inference and rollback on verification errors. | [Repository and documentation](https://github.com/Shadow-lab228/michelangelo-component-splitter) |
+
+### Product engineering
+
+| Product | Problem addressed | Public reference |
+| :--- | :--- | :--- |
+| **SnapSite** | Keeping construction reporting useful in low-connectivity environments, with offline workflows and on-device AI. | [Product page](https://baronyco.com/products/snapsite) |
+| **Aurivox** | Local Windows transcription designed to keep audio processing on the user's device. | [Microsoft Store listing](https://apps.microsoft.com/detail/9NCS5KCN8N9Z) |
+| **Rootaris** | Natural-language access to Windows system information and maintenance workflows. | [Product page](https://baronyco.com/products/rootaris) |
+| **AgentTether** | Managing AI-agent expenditure through budget controls and operational guardrails. | [Product page](https://baronyco.com/products/agenttether) |
+
+<sub>These examples describe documented project functionality and product objectives. They do not imply sole authorship, independent performance certification or that every feature has been validated for production.</sub>
+
+---
 
 ## About Barony
 
-[Barony](https://baronyco.com) is a software house building practical tools for businesses, developers and creators. Its products address needs in construction, manufacturing, service operations, publishing, productivity and personal computing.
+[Barony](https://baronyco.com) is a software house developing practical, privacy-conscious tools for businesses, developers and creators. Its portfolio serves needs across construction, manufacturing, service operations, publishing, productivity and personal computing.
 
-The company's philosophy centers on craft, privacy and permanence: useful software, transparent product decisions and respect for user control. Local processing is preferred where it is suitable to the workload.
+The house's guiding principles are **craft, privacy and permanence**: create useful software, respect user control, and design for continued improvement. On-device intelligence is preferred where it is appropriate to the workload.
 
-**18 products in the official catalog · 14 listed as live · 4 in development**
+| Official product catalog | Listed as live | In development |
+| :---: | :---: | :---: |
+| **18 products** | **14 products** | **4 products** |
+
+<sub>Catalog classifications reflect Barony's published product roster, not adoption or revenue figures.</sub>
 
 [Company overview](https://baronyco.com/company) · [Privacy standard](https://baronyco.com/privacy) · [Services](https://baronyco.com/services)
 
 ## Technical capabilities
 
-| Discipline | Application |
+| Discipline | Technologies and practical focus |
 | :--- | :--- |
-| Full-stack development | Building application interfaces, APIs and data-backed workflows using TypeScript, JavaScript, React, Node.js and Firebase. |
-| Cross-platform software | Designing for web, mobile and desktop environments; exploring shared application architecture with Expo. |
-| Applied AI | Developing and evaluating workflows involving language models, on-device inference, intelligent automation and Python. |
-| Systems & infrastructure | Working with authentication, data models, deployment, version control and application architecture. |
-| Creative engineering | Exploring interactive simulation, 3D workflows and creative applications with Unity and Blender. |
-| Software quality | Using testable requirements, code review, automated testing and incremental releases to improve reliability. |
+| Application engineering | TypeScript, JavaScript, React, React Native and Expo; application interfaces, state and cross-platform workflows. |
+| Backend & infrastructure | Node.js, Firebase, Vercel; APIs, authentication, data modeling and deployment. |
+| Applied AI | Python, local language models, Ollama, AI-assisted implementation and automation. |
+| Interactive & creative systems | Three.js, Unity, Blender; real-time graphics, simulation and 3D workflows. |
+| Software quality | Git, architecture, type checking, automated tests and incremental delivery. |
 
 <div align="center">
 
@@ -51,17 +79,17 @@ The company's philosophy centers on craft, privacy and permanence: useful softwa
 
 <sub>Technology icons from <a href="https://github.com/devicons/devicon">Devicon</a>.</sub>
 
-## Selected engineering work
+## Engineering approach
 
-These examples illustrate the kinds of technical problems addressed across the Barony portfolio. The linked product pages and public listings provide further information; they are not claims of independently audited performance.
+I aim to build software that is useful, understandable and maintainable. My working principles are:
 
-| Product | Engineering focus | Public reference |
-| :--- | :--- | :--- |
-| **SnapSite** | Offline-first reporting workflows and on-device AI for construction teams. | [Product overview](https://baronyco.com/products/snapsite) |
-| **Aurivox** | Local speech transcription, with an emphasis on keeping audio on the user's device. | [Microsoft Store listing](https://apps.microsoft.com/detail/9NCS5KCN8N9Z) |
-| **Rootaris** | Natural-language interfaces for Windows system information and maintenance. | [Product overview](https://baronyco.com/products/rootaris) |
-| **AgentTether** | Budget controls and operational guardrails for autonomous AI workflows. | [Product overview](https://baronyco.com/products/agenttether) |
-| **AppFlow** | Centralizing application release and store-readiness workflows. | [Product overview](https://baronyco.com/products/appflow) |
+- **Define the problem.** Establish the intended user workflow, constraints and acceptance criteria before expanding scope.
+- **Design for control.** Consider data ownership, permission boundaries, local processing and operational costs.
+- **Make implementation reviewable.** Develop in manageable increments with clear interfaces and purposeful dependencies.
+- **Verify before release.** Evaluate behavior against requirements, account for failure modes and keep unverified claims separate from demonstrated results.
+- **Improve through evidence.** Use feedback, observed defects and meaningful outcomes to guide the next iteration.
+
+<img src="./assets/premium-engineering.svg" width="100%" alt="Design, Generate, Verify, Harden, Operate — engineering framework">
 
 ---
 
@@ -221,42 +249,28 @@ These four products are in development; their features and release plans may evo
 
 ## Additional development projects
 
-Alongside the current official Barony catalog, I am exploring other directions in engineering education and developer tooling.
+Outside the current official Barony catalog, I am exploring engineering education and developer intelligence:
 
-- **[Atomroo](https://atomroo.com)** — interactive engineering and invention, exploring simulation and learning by building.
-- **[RepoVisual](https://repovisual.vercel.app)** — visual codebase navigation and browser-local AI.
+- **[Atomroo](https://atomroo.com)** — an interactive engineering and invention platform exploring simulation and learning through experimentation.
+- **[RepoVisual](https://repovisual.vercel.app)** — a developer tool exploring visual codebase navigation and browser-local AI.
 
 ---
-
-## Engineering approach
-
-My goal is to produce useful, understandable software that can be improved over time. The principles guiding my work are:
-
-- **Architecture before implementation:** establish requirements, data boundaries, constraints and acceptance criteria before substantial development.
-- **Privacy and user control:** consider data minimization, permission boundaries and appropriate local processing from the outset.
-- **Verification before confidence:** distinguish implemented features from tested behavior and validated release readiness.
-- **Maintainability and operational awareness:** consider dependencies, failure recovery, deployment and the ongoing cost of supporting a product.
-- **Iterative improvement:** use feedback and evidence to guide changes rather than measuring progress by feature count alone.
-
-<img src="./assets/premium-engineering.svg" width="100%" alt="Design, Generate, Verify, Harden, Operate — engineering framework">
 
 ## Engineering insights
 
-**Barony Engineering Insights** is a technical writing initiative exploring software engineering, AI-assisted development, product architecture and emerging technologies.
+**Barony Engineering Insights** is a technical writing initiative focused on the practical work of building software: architecture, local AI, engineering trade-offs and product development.
 
 ### Beyond Vibe Coding: Turning AI-Generated Code Into Production-Ready Software
 
-This article explores the distinction between rapid code generation and dependable software engineering. Its proposed framework — Design, Generate, Verify, Harden and Operate — emphasizes architecture, testing, security and operational responsibility.
+An article exploring how architecture, testing, security and operational discipline can complement AI-assisted implementation. The proposed Design → Generate → Verify → Harden → Operate framework encourages developers to evaluate generated work through evidence rather than appearance.
 
----
+## Explore Barony
 
-## Explore my work
-
-For company information, product details and services, visit the official Barony website. Public source repositories and contribution activity can be explored through GitHub.
+For company information, software products and services, visit the official Barony website. For source code and development activity, explore the public repositories on this GitHub account.
 
 <div align="center">
 
-[**Company website**](https://baronyco.com) &nbsp; · &nbsp; [**Products**](https://baronyco.com/products) &nbsp; · &nbsp; [**Services**](https://baronyco.com/services) &nbsp; · &nbsp; [**Public repositories**](https://github.com/Shadow-lab228?tab=repositories)
+[**Company**](https://baronyco.com/company) &nbsp; · &nbsp; [**Products**](https://baronyco.com/products) &nbsp; · &nbsp; [**Services**](https://baronyco.com/services) &nbsp; · &nbsp; [**Public repositories**](https://github.com/Shadow-lab228?tab=repositories)
 
 **BARONY** · Modern Noble Authority
 
