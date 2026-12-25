@@ -4,35 +4,74 @@
 
 # Abe Hiebert
 
-**Software developer · Product builder · Barony**
+**Software Developer · Technology Entrepreneur · Product Builder**
 
-[**Barony website**](https://baronyco.com) &nbsp; · &nbsp; [**Product portfolio**](#product-portfolio) &nbsp; · &nbsp; [**Engineering approach**](#engineering-approach) &nbsp; · &nbsp; [**Engineering insights**](#engineering-insights)
+Building practical software at the intersection of artificial intelligence, business operations and developer technology.
+
+[**Barony**](https://baronyco.com) &nbsp; · &nbsp; [**Selected work**](#selected-engineering-work) &nbsp; · &nbsp; [**Product portfolio**](#product-portfolio) &nbsp; · &nbsp; [**Engineering approach**](#engineering-approach)
 
 </div>
 
 ---
 
-## About me
+## Professional profile
 
-I'm an independent software developer and product builder working across artificial intelligence, business software, developer tools and creative technology. Through Barony, I explore how thoughtful engineering can solve everyday problems for people and businesses.
+I develop software products that address practical problems for businesses, developers and everyday users. My work through Barony spans full-stack applications, AI-assisted workflows, cross-platform development and privacy-conscious software.
 
-My interests include full-stack application development, local-first AI, system architecture, cross-platform software, and the practical work of turning a promising idea into a dependable product. I value the ability to explain technical decisions, test assumptions, and improve software through iteration.
+I am particularly interested in bringing intelligence closer to the user: processing information locally where practical, reducing unnecessary operational complexity, and building tools that fit the workflows they are designed to support.
+
+My development process combines product design, system architecture, implementation, testing and iteration. I use AI-assisted development as an engineering tool, with the aim of evaluating its output against explicit requirements rather than treating generation as proof of correctness.
 
 ## About Barony
 
-**Software for people who do real work.** Barony is a software house focused on practical, privacy-conscious applications for businesses, developers and creators. Its portfolio spans field operations, AI-assisted workflows, desktop utilities, publishing, education and consumer software.
+[Barony](https://baronyco.com) is a software house building practical tools for businesses, developers and creators. Its products address needs in construction, manufacturing, service operations, publishing, productivity and personal computing.
 
-The common objective is to build useful products that respect users' time, data and control. Read more about the [company](https://baronyco.com/company) and its [privacy standard](https://baronyco.com/privacy).
+The company's philosophy centers on craft, privacy and permanence: useful software, transparent product decisions and respect for user control. Local processing is preferred where it is suitable to the workload.
+
+**18 products in the official catalog · 14 listed as live · 4 in development**
+
+[Company overview](https://baronyco.com/company) · [Privacy standard](https://baronyco.com/privacy) · [Services](https://baronyco.com/services)
+
+## Technical capabilities
+
+| Discipline | Application |
+| :--- | :--- |
+| Full-stack development | Building application interfaces, APIs and data-backed workflows using TypeScript, JavaScript, React, Node.js and Firebase. |
+| Cross-platform software | Designing for web, mobile and desktop environments; exploring shared application architecture with Expo. |
+| Applied AI | Developing and evaluating workflows involving language models, on-device inference, intelligent automation and Python. |
+| Systems & infrastructure | Working with authentication, data models, deployment, version control and application architecture. |
+| Creative engineering | Exploring interactive simulation, 3D workflows and creative applications with Unity and Blender. |
+| Software quality | Using testable requirements, code review, automated testing and incremental releases to improve reliability. |
+
+<div align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="38" height="38" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" title="Node.js"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="38" height="38" alt="Firebase" title="Firebase"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="38" height="38" alt="Blender" title="Blender"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git">
+
+</div>
+
+<sub>Technology icons from <a href="https://github.com/devicons/devicon">Devicon</a>.</sub>
+
+## Selected engineering work
+
+These examples illustrate the kinds of technical problems addressed across the Barony portfolio. The linked product pages and public listings provide further information; they are not claims of independently audited performance.
+
+| Product | Engineering focus | Public reference |
+| :--- | :--- | :--- |
+| **SnapSite** | Offline-first reporting workflows and on-device AI for construction teams. | [Product overview](https://baronyco.com/products/snapsite) |
+| **Aurivox** | Local speech transcription, with an emphasis on keeping audio on the user's device. | [Microsoft Store listing](https://apps.microsoft.com/detail/9NCS5KCN8N9Z) |
+| **Rootaris** | Natural-language interfaces for Windows system information and maintenance. | [Product overview](https://baronyco.com/products/rootaris) |
+| **AgentTether** | Budget controls and operational guardrails for autonomous AI workflows. | [Product overview](https://baronyco.com/products/agenttether) |
+| **AppFlow** | Centralizing application release and store-readiness workflows. | [Product overview](https://baronyco.com/products/appflow) |
 
 ---
 
 ## Product portfolio
 
-The complete portfolio below follows the catalog on the official Barony website. Each product cover, product name and **Explore** link opens the corresponding Barony product page, so visitors can learn about the product before navigating to its application or store listing.
+Barony's product portfolio addresses practical needs across business operations, developer workflows, privacy-conscious computing and creative work. Select any product image, title or Explore link for its official product page.
 
 ### Live products
 
-The following 14 products are listed as live on the Barony website.
+Fourteen products currently listed as live in the official catalog.
 
 <table>
 <tr>
@@ -137,7 +176,7 @@ The following 14 products are listed as live on the Barony website.
 
 ### In development
 
-Four additional products are listed as in development. Their functionality and release plans may change.
+These four products are in development; their features and release plans may evolve.
 
 <table>
 <tr>
@@ -170,7 +209,7 @@ Four additional products are listed as in development. Their functionality and r
 </tr>
 </table>
 
-<sub>Images are original website assets. Cloak uses the official Barony crest, consistent with its current website listing. Product descriptions summarize the official catalog; listing status is not an independent production audit.</sub>
+<sub>Product imagery and availability classifications follow the official Barony catalog.</sub>
 
 <div align="center">
 
@@ -180,71 +219,45 @@ Four additional products are listed as in development. Their functionality and r
 
 ---
 
-## Other development projects
+## Additional development projects
 
-Beyond the current Barony website catalog, I am also exploring:
+Alongside the current official Barony catalog, I am exploring other directions in engineering education and developer tooling.
 
-- [**Atomroo**](https://atomroo.com) — an interactive engineering and invention platform focused on learning by building.
-- [**RepoVisual**](https://repovisual.vercel.app) — a visual approach to understanding software repositories and exploring browser-local AI.
+- **[Atomroo](https://atomroo.com)** — interactive engineering and invention, exploring simulation and learning by building.
+- **[RepoVisual](https://repovisual.vercel.app)** — visual codebase navigation and browser-local AI.
 
 ---
-
-## Technical capabilities
-
-I work with technologies appropriate to the problem rather than selecting a stack before understanding the requirements.
-
-| Area | Technologies & interests |
-| :--- | :--- |
-| Application engineering | TypeScript, JavaScript, React, Expo, cross-platform development |
-| Backend & cloud | Node.js, Firebase, Vercel, APIs and data modeling |
-| Artificial intelligence | Python, local language models, AI-assisted development and automation |
-| Creative engineering | Unity, Blender, simulation and 3D workflows |
-| Software delivery | Git, architecture, testing, deployment and iterative improvement |
-
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" title="TypeScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="38" height="38" alt="React" title="React"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" title="Node.js"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" width="38" height="38" alt="Firebase" title="Firebase"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" width="38" height="38" alt="Blender" title="Blender"> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git">
-
-</div>
-
-<sub>Technology icons from <a href="https://github.com/devicons/devicon">Devicon</a>.</sub>
 
 ## Engineering approach
 
-My approach to building software emphasizes the following principles:
+My goal is to produce useful, understandable software that can be improved over time. The principles guiding my work are:
 
-- **Purpose before implementation.** Understand the actual user problem, define the scope, and design the system around it.
-- **Privacy and user control.** Prefer data minimization, explicit permissions and local processing where appropriate.
-- **Evidence over assumptions.** Use testing, code review and acceptance criteria to distinguish implementation from verified behavior.
-- **Maintainability.** Keep architecture understandable, dependencies purposeful and future changes manageable.
-- **Continuous improvement.** Learn from real feedback, prioritize defects and refine the product incrementally.
+- **Architecture before implementation:** establish requirements, data boundaries, constraints and acceptance criteria before substantial development.
+- **Privacy and user control:** consider data minimization, permission boundaries and appropriate local processing from the outset.
+- **Verification before confidence:** distinguish implemented features from tested behavior and validated release readiness.
+- **Maintainability and operational awareness:** consider dependencies, failure recovery, deployment and the ongoing cost of supporting a product.
+- **Iterative improvement:** use feedback and evidence to guide changes rather than measuring progress by feature count alone.
 
-<img src="./assets/premium-engineering.svg" width="100%" alt="Design, Generate, Verify, Harden, Operate — the proposed engineering framework">
-
----
+<img src="./assets/premium-engineering.svg" width="100%" alt="Design, Generate, Verify, Harden, Operate — engineering framework">
 
 ## Engineering insights
 
-### Beyond Vibe Coding
+**Barony Engineering Insights** is a technical writing initiative exploring software engineering, AI-assisted development, product architecture and emerging technologies.
 
-*Turning AI-generated code into production-ready software.*
+### Beyond Vibe Coding: Turning AI-Generated Code Into Production-Ready Software
 
-An exploration of the distinction between generating code and engineering software that people can depend on. The central idea is to combine rapid AI-assisted implementation with architecture, independent verification, security, and operational discipline.
-
-I aim to share practical lessons about software engineering, product development, local AI and emerging technology through Barony Engineering Insights.
+This article explores the distinction between rapid code generation and dependable software engineering. Its proposed framework — Design, Generate, Verify, Harden and Operate — emphasizes architecture, testing, security and operational responsibility.
 
 ---
 
 ## Explore my work
 
-This profile brings together my areas of interest, public projects and the wider Barony product portfolio. For further information about specific applications or company services, use the official website.
+For company information, product details and services, visit the official Barony website. Public source repositories and contribution activity can be explored through GitHub.
 
 <div align="center">
 
-[**Barony**](https://baronyco.com) &nbsp; · &nbsp; [**Product catalog**](https://baronyco.com/products) &nbsp; · &nbsp; [**Public GitHub repositories**](https://github.com/Shadow-lab228?tab=repositories)
+[**Company website**](https://baronyco.com) &nbsp; · &nbsp; [**Products**](https://baronyco.com/products) &nbsp; · &nbsp; [**Services**](https://baronyco.com/services) &nbsp; · &nbsp; [**Public repositories**](https://github.com/Shadow-lab228?tab=repositories)
 
 **BARONY** · Modern Noble Authority
-
-*Always learning. Always building.*
 
 </div>
