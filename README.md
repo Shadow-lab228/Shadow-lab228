@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://baronyco.com"><img src="./assets/official/logo-crest.jpg" width="124" alt="Official Barony crest"></a>
+<a href="https://baronyco.com"><img src="./assets/barony-banner.webp" width="100%" alt="BARONY — Software for people who do real work."></a>
 
 # Abe Hiebert
 
